@@ -1,0 +1,17 @@
+{
+ "checked": 763668,
+ "discrepancies": 4064,
+ "zero_before_valid": 0,
+ "repetitions": 13498,
+ "prior_or_other": 32640,
+ "tokens": 347998,
+ "confirmed_unique_hits": 334500,
+ "only_later": 4064,
+ "only_later_test": 3015,
+ "priors": 8771,
+ "test_people": 2357,
+ "test_lists": 37712,
+ "practice_lists": 4714,
+ "test_pool": 554,
+ "max_repeat_study_words": 0
+}

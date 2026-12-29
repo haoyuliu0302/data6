@@ -1,0 +1,12 @@
+{
+  "when": "2026-12-26T15:53:54.280300+00:00",
+  "stage": "Before Pazdera outcome extraction. After presentations, publication, source code, public inclusion metadata, prior papers and two new data sources.",
+  "files": {
+    "verify/paz_design.csv": "8f94bd41bbb91382b9de6270e536d212da7b8c52424dfea77df9a2c74fe8d637",
+    "sources/paz.zip": "9a3124359388dd60bcee1e3f988311a633d44f99592288b7c413003901f8f766",
+    "local_penn/paz_layout.npz": "fb70bd92394b38d0432cf38b136a8fa970564d8c3ab39d50acca3984e4fe380b",
+    "scripts/paz_design.py": "646a464fa31556333e6eefcd114449993a960ba5006c0b385103d6729afd40bc",
+    "scripts/paz_outcomes.py": "0520efc3e0610bce241580f794065e53a63ac5579a66ff7417e4523ba96aadaa",
+    "verify/locked_outputs/manifest.json": "9ca614907dfd2c9c42fbc531a80cc89fc66aad4fe757b912cae3ac8a1914639b"
+  }
+}

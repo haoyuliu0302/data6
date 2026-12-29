@@ -1,0 +1,68 @@
+[
+ {
+  "file": "peersBehavior.zip",
+  "url": "https://codeload.github.com/OpenNeuroDatasets/ds004395/zip/798377a4d33134c86a239f7424531c2e8570cf61",
+  "sha256": "ceab66b09b1396327d020fd689b98e57a98da31bfd7978af9d116fc4176fd311",
+  "bytes": 369223336
+ },
+ {
+  "file": "usf.txt",
+  "url": "https://raw.githubusercontent.com/teonbrooks/free_association/ae69057740258e9514f7fac9681976151b601e41/free/free_association.txt",
+  "sha256": "bb4f1823167c4e586766543a1bc316712d806875d94ced3a526674857157611f",
+  "bytes": 10295226
+ },
+ {
+  "file": "glove100.gz",
+  "url": "https://github.com/piskvorky/gensim-data/releases/download/glove-wiki-gigaword-100/glove-wiki-gigaword-100.gz",
+  "sha256": "4934d4708bf3d65f28fc984dbbfa18af9cbd2505d166a7258a1a957808559b43",
+  "bytes": 134300434
+ },
+ {
+  "file": "peled_confusionMatrix.csv",
+  "url": "https://osf.io/download/6a59bf4a530fa471eb9b67ab/",
+  "bytes": 65440,
+  "sha256": "bbd0df59b9bffa65e4bc9ba67b435d80092fc5437917b1ea0f06314834453dd1"
+ },
+ {
+  "file": "peled_raw_data.zip",
+  "url": "https://osf.io/download/6aabc8dd3eacdf2202ce6641/",
+  "bytes": 518883,
+  "sha256": "5bdc975c6e0f538849a8dca3cac1962986bbb308d59684b08a26cb1c06d3466d"
+ },
+ {
+  "file": "paz.zip",
+  "url": "https://codeload.github.com/jpazdera/PazdKaha22/zip/9e394a7655bd97f966e3d15e694cae9745bd5eb1",
+  "sha256": "9a3124359388dd60bcee1e3f988311a633d44f99592288b7c413003901f8f766",
+  "bytes": 339104275
+ },
+ {
+  "file": "mund.nc",
+  "url": "https://osf.io/download/60cb9b4918f70b0586a76c7e/",
+  "sha256": "d3cb63390cb8bc8fceacd75dfb1e88b90aa0b5167d8251c222cb9498ffd7a307",
+  "bytes": 80410056
+ },
+ {
+  "file": "mundwords.txt",
+  "url": "https://osf.io/download/60cb9b51f3ce940588248bea/",
+  "sha256": "5dcf7e9afef6079fb377090ab9f143a178a9529b5a35ca649aa14cdb13f58dd8",
+  "bytes": 11300
+ },
+ {
+  "file": "mundwas.csv",
+  "url": "https://osf.io/download/60cb9b55da0ff2058d38f695/",
+  "sha256": "4ca6b21f58a1227932ca4ce08f3dee2a277265464933ac7b2f180c4ff537e69a",
+  "bytes": 67552764
+ },
+ {
+  "file": "mund26.nc",
+  "url": "https://osf.io/download/6682fb0ca5387a0021a3cdc6/",
+  "sha256": "c9450d585762e5cf09b870d10045ac6b4ec89e6ed504db85ae2d26acf77de9c1",
+  "bytes": 6896449
+ },
+ {
+  "file": "mund26words.txt",
+  "url": "https://osf.io/download/6682fb4b1783be00219a2206/",
+  "sha256": "5dcf7e9afef6079fb377090ab9f143a178a9529b5a35ca649aa14cdb13f58dd8",
+  "bytes": 11300
+ }
+]

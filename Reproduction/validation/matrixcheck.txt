@@ -1,0 +1,15 @@
+     task compare     est      lo      hi
+immediate    AB-W -0.0609 -0.0801 -0.0418
+immediate    BC-W  0.1826  0.1592  0.2060
+     paz1    AB-W -0.0695 -0.0929 -0.0461
+     paz1    BC-W  0.1648  0.1194  0.2101
+     paz2    AB-W -0.0471 -0.0655 -0.0287
+     paz2    BC-W  0.1583  0.1262  0.1904
+  delayed    AB-W -0.0267 -0.0386 -0.0148
+  delayed    BC-W  0.0508  0.0345  0.0671
+   random    AB-W -0.0039 -0.0895  0.0818
+   random    BC-W  0.0678 -0.0230  0.1585
+5018 1638 0.0
+threshold mismatches 0
+threshold mismatches 0
+threshold mismatches 0

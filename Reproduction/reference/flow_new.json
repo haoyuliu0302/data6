@@ -1,0 +1,23 @@
+{
+  "random": {
+    "source": 825,
+    "demographic_eligible": 817,
+    "analyzed_people": 680,
+    "excluded_lists_among_retained": 427,
+    "lists": 19973,
+    "exclusions_by_condition": [
+      71,
+      278,
+      78
+    ],
+    "nonnegative_repeats": 4267,
+    "reported_over_32": 7,
+    "padding_gaps": 0
+  },
+  "switch": {
+    "source": 682,
+    "passed": 605,
+    "checks_including_missing": 0,
+    "padding_gaps": 0
+  }
+}

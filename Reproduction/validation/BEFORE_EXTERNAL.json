@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-26T15:39:43.270450+00:00",
+  "scope": "Local record. After public originals, code, schemas, actual assignments and presentation counts. Before loading recall fields of either Mundorf task. Existing PEERS outcomes known. No registration.",
+  "hashes": {
+    "local_penn/frozen_group.npz": "dbf7a039877ce04731c8fe8381c3f470625980c305cdcd2475e3d8dd6e88022b",
+    "results/frozen_group.csv": "519ec50b8f8f8fdd311e31ddf0b0c59d8fa6449d499cbcad99a68c660d16f30e",
+    "scripts/b1_entry.py": "2f2a820cefc3395ac4be079eb2424a2fdd8ce508e8f04da01f771164d03dcb02",
+    "scripts/b2_frozen.py": "bdab98885bccf8bb4643f00151dff73121ad8634f7ba1abaa18205e6ce3822ae",
+    "scripts/b3_instruction.py": "20129eed6af13538f7df4afa736a0d4fd0ccb94e027ec27e966991246b14c0d0",
+    "scripts/design_screen.py": "05497ab6650e056b27df2226c895d065fb68a4c706203725b51ca5d5e2db0411",
+    "scripts/entry_choice.py": "e9f0b6d3f34d5d217e2db4b2a6ed66d000983e603445f980049bf6189e209602",
+    "scripts/entry_core.cpp": "7633093c78dfd0c4e25fdf3eba27108759eb64bf9df9123e7809bbde3c5259d5",
+    "scripts/entry_models.py": "25889402774e41e591438c89f0f6fb636bda68d4778cb10daa3e0e3eb9e9dfc3",
+    "scripts/new_data.py": "eef9c7e2c788e407de50237fc9ef926a93e1a6d21eef2a86faa4749203304235",
+    "scripts/personal.py": "057277a0630a2119ea3cee011dcfffdbe0c769ffdfd79d8516dc1140497f450d",
+    "scripts/portable.py": "ffe9f6a5a8b0abceb7a9dec314aba8b3a4e8f6cebbd39008759392f332a45361",
+    "scripts/word_layout.py": "19de9eae441c19801e964fcf8efc0a31d424787137882672e58fc9fc7c2cd0db",
+    "sources/mund.nc": "d3cb63390cb8bc8fceacd75dfb1e88b90aa0b5167d8251c222cb9498ffd7a307",
+    "sources/mund26.nc": "c9450d585762e5cf09b870d10045ac6b4ec89e6ed504db85ae2d26acf77de9c1",
+    "sources/mund26words.txt": "5dcf7e9afef6079fb377090ab9f143a178a9529b5a35ca649aa14cdb13f58dd8",
+    "sources/mundwas.csv": "4ca6b21f58a1227932ca4ce08f3dee2a277265464933ac7b2f180c4ff537e69a",
+    "sources/mundwords.txt": "5dcf7e9afef6079fb377090ab9f143a178a9529b5a35ca649aa14cdb13f58dd8",
+    "verify/mund_design.csv": "d5781de8a6933e1a02c66c9abcfcb9608b69e6a5a1301f4d58be1c649e77b378"
+  }
+}

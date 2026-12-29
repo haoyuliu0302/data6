@@ -1,0 +1,9 @@
+printed 1469 elapsed 5.41 same reported id slots 1.0
+ref, port, alt [0.5671 0.5671 0.5671]
+pfr MAE vs reference 0.0
+square 1469 elapsed 5.41 same reported id slots 0.9997
+ref, port, alt [0.5685 0.5685 0.5694]
+pfr MAE vs reference 1e-05
+literal 384 elapsed 2.06 same reported id slots 0.999
+ref, port, alt [0.6926 0.6926 0.6904]
+pfr MAE vs reference 0.00011

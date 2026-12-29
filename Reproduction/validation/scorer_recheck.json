@@ -1,0 +1,17 @@
+{
+  "initial_sha256": "0520efc3e0610bce241580f794065e53a63ac5579a66ff7417e4523ba96aadaa",
+  "current_sha256": "7252535a9aca67b10b2f1cc0763048c1c6d7f7f0e6d0ae4a6d6ac4998aa40de2",
+  "initial_checks": {
+    "checked": 763668,
+    "discrepancies": 4064,
+    "zero_before_valid": 0,
+    "repetitions": 13498,
+    "prior_or_other": 32640
+  },
+  "rank_mismatch": 0,
+  "test_mismatch": 0,
+  "first_mismatch": 0,
+  "trial_count": 42426,
+  "test_lists": 37712,
+  "data_sha256": "0d64890f45c772303f97775358b1a47c5b660e2c0f165a68d33811e9197e0e2b"
+}
